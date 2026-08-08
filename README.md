@@ -1,21 +1,29 @@
-# Deep Learning Based Side-Channel Analysis on AES Cryptographic Systems
+# Deep Learning-Based Side-Channel Analysis on AES Cryptographic Systems
 
 ## Overview
 
-This project demonstrates how Deep Learning techniques can be applied to Side-Channel Analysis (SCA) on AES cryptographic systems. The application simulates AES encryption traces and uses a trained deep learning model to analyze side-channel information through an interactive Flask web interface.
+This project demonstrates the application of Deep Learning techniques for Side-Channel Analysis (SCA) on AES cryptographic systems. The application simulates AES encryption traces and uses a trained deep learning model to analyze leakage patterns through an interactive Flask web application.
+
+This project was developed as an academic project to explore the intersection of Artificial Intelligence and Cybersecurity.
+
+---
 
 ## Live Demo
 
-https://aessidechannelanalysis-production.up.railway.app/
+🔗 https://aessidechannelanalysis-production.up.railway.app/
+
+---
 
 ##  Features
 
-- Deep Learning-based Side-Channel Analysis
 - AES Encryption Demonstration
-- Flask Web Application
-- Interactive User Interface
-- TensorFlow Model Integration
-- Prediction using Trained Model
+- Deep Learning-Based Side-Channel Analysis
+- Interactive Flask Web Application
+- TensorFlow Model Prediction
+- Simple and User-Friendly Interface
+- Educational Demonstration of AI in Cryptography
+
+---
 
 ## Technologies Used
 
@@ -23,14 +31,16 @@ https://aessidechannelanalysis-production.up.railway.app/
 - Flask
 - TensorFlow
 - NumPy
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
+
+---
 
 ## Project Structure
 
 ```
-AES-Side-Channel-Analysis/
+AES-Side-Channel-Analysis
 │
 ├── app.py
 ├── train_model.py
@@ -38,8 +48,11 @@ AES-Side-Channel-Analysis/
 ├── requirements.txt
 ├── model/
 ├── static/
-└── templates/
+├── templates/
+└── README.md
 ```
+
+---
 
 ## Installation
 
@@ -53,29 +66,40 @@ pip install -r requirements.txt
 python app.py
 ```
 
-##  Dataset
+---
+
+## Dataset
 
 The original ASCAD dataset is **not included** in this repository because it is approximately **2 GB** in size.
 
-You can obtain the official ASCAD dataset from the ANSSI ASCAD project repository. :contentReference[oaicite:0]{index=0}
+You can download the official ASCAD dataset from:
 
-After downloading it, place the files inside the `dataset/` directory before training the model.
+https://github.com/ANSSI-FR/ASCAD
+
+After downloading, place the dataset inside the `dataset/` folder before training the model.
+
+---
 
 ##  Model
 
-The project includes a pre-trained TensorFlow model (`cnn_model.h5`) for demonstration purposes.
+A pre-trained TensorFlow model is included for demonstration purposes.
 
-##  Future Improvements
+---
+
+##  Future Enhancements
 
 - Improve prediction accuracy
-- Support additional cryptographic algorithms
-- Add real-time trace visualization
+- Add more visualization of side-channel traces
+- Support multiple cryptographic algorithms
 - Enhance UI/UX
-- Deploy updated models automatically
+- Integrate real-time trace analysis
 
-##  Author
+---
+
+## Author
 
 **Sery Mathew**
 
-B.Tech – Computer Science & Engineering (AI & ML)
+B.Tech – Computer Science & Engineering (Artificial Intelligence & Machine Learning)
 
+GitHub: https://github.com/serymathew2005-star
